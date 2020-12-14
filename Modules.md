@@ -1,3 +1,6 @@
+### Proposal
+---
+
 I'm proposing to allow the following syntax in Source:
 
 ```
@@ -11,6 +14,7 @@ This means that we will explicitly import modules (libraries) from now on, in or
 
 ```
 import { heart as lung, show as view, stack, sail } from 'lib/runes';
+
 view(stack(lung, sail));
 ```
 This will:
@@ -20,7 +24,7 @@ This will:
 
 For Source 2021, the path will be resolved to:
 `https://github.com/source-academy/modules/tree/master/`
-This means that from 'lib/runes' refers to
+This means that `from 'lib/runes'` refers to
 `https://github.com/source-academy/modules/tree/master/lib/runes.js` (the default file extension will be .js)
 
 The Source Academy frontend will fetch the module from the backend, which of course will cache it. Our modules can still be written in JavaScript and loaded in the frontend in whatever way works (e.g. eval).
